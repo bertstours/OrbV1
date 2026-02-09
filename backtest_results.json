@@ -1,0 +1,233 @@
+{
+  "summary": {
+    "totalTrades": 1479,
+    "winRate": "51.05%",
+    "netPnl": "9.34%",
+    "finalBalance": "1091.16",
+    "startPrice": 84385.8,
+    "endPrice": 61899.5,
+    "marketReturn": "-26.65%"
+  },
+  "trades": [
+    {
+      "direction": "down",
+      "entryPrice": 63236.74,
+      "entryTime": 1770325020000,
+      "targetTime": 1770325320000,
+      "exitPrice": 64218.3,
+      "exitTime": 1770325320000,
+      "pnl": -1.552198927395696,
+      "profit": -16.704545487630458,
+      "finalBalance": 1059.4813217231922
+    },
+    {
+      "direction": "up",
+      "entryPrice": 63821.05,
+      "entryTime": 1770325800000,
+      "targetTime": 1770326100000,
+      "exitPrice": 63310.82,
+      "exitTime": 1770326100000,
+      "pnl": -0.7994697674200021,
+      "profit": -8.470232858638768,
+      "finalBalance": 1051.0110888645534
+    },
+    {
+      "direction": "down",
+      "entryPrice": 63801.23,
+      "entryTime": 1770326700000,
+      "targetTime": 1770327000000,
+      "exitPrice": 64026.35,
+      "exitTime": 1770327000000,
+      "pnl": -0.3528458620625266,
+      "profit": -3.708449136876881,
+      "finalBalance": 1047.3026397276765
+    },
+    {
+      "direction": "up",
+      "entryPrice": 63514.94,
+      "entryTime": 1770327240000,
+      "targetTime": 1770327540000,
+      "exitPrice": 63799.4,
+      "exitTime": 1770327540000,
+      "pnl": 0.4478631326739805,
+      "profit": 4.690482410861663,
+      "finalBalance": 1051.9931221385382
+    },
+    {
+      "direction": "down",
+      "entryPrice": 63799.4,
+      "entryTime": 1770327540000,
+      "targetTime": 1770327840000,
+      "exitPrice": 63571.46,
+      "exitTime": 1770327840000,
+      "pnl": 0.35727608723593374,
+      "profit": 3.7585198647677065,
+      "finalBalance": 1055.751642003306
+    },
+    {
+      "direction": "up",
+      "entryPrice": 63571.46,
+      "entryTime": 1770327840000,
+      "targetTime": 1770328140000,
+      "exitPrice": 63712,
+      "exitTime": 1770328140000,
+      "pnl": 0.22107404800833722,
+      "profit": 2.3339928918911967,
+      "finalBalance": 1058.0856348951972
+    },
+    {
+      "direction": "up",
+      "entryPrice": 63712,
+      "entryTime": 1770328140000,
+      "targetTime": 1770328440000,
+      "exitPrice": 63287.45,
+      "exitTime": 1770328440000,
+      "pnl": -0.6663579859367198,
+      "profit": -7.050638126173391,
+      "finalBalance": 1051.0349967690238
+    },
+    {
+      "direction": "down",
+      "entryPrice": 63400.36,
+      "entryTime": 1770328980000,
+      "targetTime": 1770329280000,
+      "exitPrice": 63130.02,
+      "exitTime": 1770329280000,
+      "pnl": 0.4264013642824801,
+      "profit": 4.481627565309438,
+      "finalBalance": 1055.5166243343333
+    },
+    {
+      "direction": "up",
+      "entryPrice": 63130.02,
+      "entryTime": 1770329280000,
+      "targetTime": 1770329580000,
+      "exitPrice": 63507.58,
+      "exitTime": 1770329580000,
+      "pnl": 0.5980672903319292,
+      "profit": 6.312699674159395,
+      "finalBalance": 1061.8293240084927
+    },
+    {
+      "direction": "down",
+      "entryPrice": 63507.58,
+      "entryTime": 1770329580000,
+      "targetTime": 1770329880000,
+      "exitPrice": 62932.98,
+      "exitTime": 1770329880000,
+      "pnl": 0.9047738868336639,
+      "profit": 9.607154446371258,
+      "finalBalance": 1071.4364784548638
+    },
+    {
+      "direction": "down",
+      "entryPrice": 63039.58,
+      "entryTime": 1770330300000,
+      "targetTime": 1770330600000,
+      "exitPrice": 64337.9,
+      "exitTime": 1770330600000,
+      "pnl": -2.0595314879953195,
+      "profit": -22.066571647646107,
+      "finalBalance": 1049.3699068072178
+    },
+    {
+      "direction": "up",
+      "entryPrice": 63680.36,
+      "entryTime": 1770331080000,
+      "targetTime": 1770331380000,
+      "exitPrice": 63953.63,
+      "exitTime": 1770331380000,
+      "pnl": 0.42912759915301485,
+      "profit": 4.503135887316043,
+      "finalBalance": 1053.873042694534
+    },
+    {
+      "direction": "up",
+      "entryPrice": 63752.63,
+      "entryTime": 1770331620000,
+      "targetTime": 1770331920000,
+      "exitPrice": 64247.29,
+      "exitTime": 1770331920000,
+      "pnl": 0.7759052450071526,
+      "profit": 8.17705621398336,
+      "finalBalance": 1062.0500989085174
+    },
+    {
+      "direction": "up",
+      "entryPrice": 64078.19,
+      "entryTime": 1770332280000,
+      "targetTime": 1770332580000,
+      "exitPrice": 64426.74,
+      "exitTime": 1770332580000,
+      "pnl": 0.5439448274053865,
+      "profit": 5.776966577466672,
+      "finalBalance": 1067.8270654859841
+    },
+    {
+      "direction": "down",
+      "entryPrice": 64374.71,
+      "entryTime": 1770332880000,
+      "targetTime": 1770333180000,
+      "exitPrice": 64653.22,
+      "exitTime": 1770333180000,
+      "pnl": -0.43263884217886506,
+      "profit": -4.619834652591113,
+      "finalBalance": 1063.207230833393
+    },
+    {
+      "direction": "up",
+      "entryPrice": 64585.62,
+      "entryTime": 1770333360000,
+      "targetTime": 1770333660000,
+      "exitPrice": 64260.44,
+      "exitTime": 1770333660000,
+      "pnl": -0.5034866894519249,
+      "profit": -5.3531068885365345,
+      "finalBalance": 1057.8541239448564
+    },
+    {
+      "direction": "up",
+      "entryPrice": 64237.54,
+      "entryTime": 1770334020000,
+      "targetTime": 1770334320000,
+      "exitPrice": 64498.36,
+      "exitTime": 1770334320000,
+      "pnl": 0.4060242655618502,
+      "profit": 4.295144437462847,
+      "finalBalance": 1062.1492683823192
+    },
+    {
+      "direction": "down",
+      "entryPrice": 64498.36,
+      "entryTime": 1770334320000,
+      "targetTime": 1770334620000,
+      "exitPrice": 63577.37,
+      "exitTime": 1770334620000,
+      "pnl": 1.4279277798691283,
+      "profit": 15.166724466907839,
+      "finalBalance": 1077.315992849227
+    },
+    {
+      "direction": "down",
+      "entryPrice": 63026.5,
+      "entryTime": 1770336000000,
+      "targetTime": 1770336300000,
+      "exitPrice": 61785.72,
+      "exitTime": 1770336300000,
+      "pnl": 1.9686639746773162,
+      "profit": 21.208731844659987,
+      "finalBalance": 1098.524724693887
+    },
+    {
+      "direction": "down",
+      "entryPrice": 60981.28,
+      "entryTime": 1770337440000,
+      "targetTime": 1770337740000,
+      "exitPrice": 61390.19,
+      "exitTime": 1770337740000,
+      "pnl": -0.6705500442102945,
+      "profit": -7.366158027095875,
+      "finalBalance": 1091.158566666791
+    }
+  ]
+}
